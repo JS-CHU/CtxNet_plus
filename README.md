@@ -55,4 +55,4 @@ torchrun --standalone --nproc-per-node=2 test.py \
 
 The evaluator reads the complete official test list and reports per-category L2 CD × 1000 and F2. F2 is the harmonic mean of precision and recall at a squared-distance threshold of `0.001`.
 
-Download the DCG and CtxNet++ [checkpoints](https://drive.google.com/drive/folders/1wHOlfIdUgiHn4ve9URWywOwdSBo3Xkyw?usp=sharing). Save them as `checkpoints/vipc_DCG.pt` and `checkpoints/vipc_CtxNetPlus.pth`, respectively, then run `python test.py`.
+Download the DCG and CtxNet++ [checkpoints](https://drive.google.com/drive/folders/1wHOlfIdUgiHn4ve9URWywOwdSBo3Xkyw?usp=sharing). Save them as `checkpoints/DCG.pt` and `checkpoints/CtxNetPlus.pth`, respectively, then run `python test.py`.
