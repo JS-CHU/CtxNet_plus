@@ -15,10 +15,10 @@ conda install -c pytorch3d 'pytorch3d=0.7.5=py310_cu118_pyt201'
 
 ## Dataset Preparation
 
-Download [ShapeNet-ViPC and its official split lists](https://github.com/Hydrogenion/ViPC). Place the extracted point clouds and `train_list.txt` and `test_list.txt` under `vipc/ShapeNetViPC_2/`.
+Download [ShapeNet-ViPC and its official split lists](https://github.com/Hydrogenion/ViPC). Place the extracted point clouds and `train_list.txt` and `test_list.txt` under `vipc/ShapeNetViPC/`.
 
 ```text
-vipc/ShapeNetViPC_2/
+vipc/ShapeNetViPC/
 ├── ShapeNetViPC-Partial/
 ├── ShapeNetViPC-GT/
 ├── train_list.txt
