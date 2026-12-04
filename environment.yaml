@@ -1,0 +1,16 @@
+name: ctxnet
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch=2.0.1=py3.10_cuda11.8_cudnn8.7.0_0
+  - torchvision=0.15.2=py310_cu118
+  - pytorch-cuda=11.8
+  - numpy=1.26
+  - mkl<2024.1
+  - fvcore
+  - iopath
+  - ninja
+  - setuptools
